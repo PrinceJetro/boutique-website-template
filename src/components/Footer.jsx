@@ -8,7 +8,7 @@ const Footer = () => (
       <div className={styles.footerSection}>
         <h3 className={styles.footerHeading}>About Us</h3>
         <p className={styles.footerText}>
-          Boutique Luxe offers carefully curated fashion pieces that combine quality, 
+          Tobest Luxury offers carefully curated fashion pieces that combine quality, 
           comfort, and timeless style for the modern individual.
         </p>
       </div>
@@ -66,7 +66,7 @@ const Footer = () => (
     </div>
 
     <div className={styles.footerBottom}>
-      <p>&copy; {new Date().getFullYear()} Boutique Luxe. All rights reserved.</p>
+      <p>&copy; {new Date().getFullYear()} Tobest Luxe. All rights reserved.</p>
       <div className={styles.legalLinks}>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Service</a>

@@ -22,7 +22,7 @@ const Header = () => {
 
         {/* Logo */}
         <Link to="/" className={styles.logo}>
-          <span className={styles['logo-main']}>Boutique</span>
+          <span className={styles['logo-main']}>Tobest</span>
           <span className={styles['logo-sub']}>Luxury Fashion</span>
         </Link>
 
